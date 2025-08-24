@@ -1,0 +1,146 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body
+{
+    font-family: Arial,sans-serif;
+}
+nav
+{
+    background-color: #333;
+    color: azure;
+    text-align: center;
+    padding: 5px 0;
+}
+nav ul
+{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 10px 0;
+}
+nav a
+{
+    text-decoration: none;
+    color: azure;
+    transition: all .5s;
+}
+nav a:hover
+{
+    color: orange;
+}
+
+section
+{
+    text-align: center;
+    margin-top: 20px;
+    background-color: #eee;
+    padding: 60px 20px;
+}
+.home
+{
+    background-color: white;
+}
+
+form
+{
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+input , 
+textarea
+{
+    padding: 5px;
+    border-radius: 8px;
+
+}
+button
+{
+    padding: 5px;
+    background-color: #333;
+    color: white;
+    transition: all .8s;
+    border: none;
+    cursor: pointer;
+}
+button:hover
+{
+    background-color: orange;
+}
+.Work
+{
+    display: flexbox;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    
+}
+.Work img 
+{
+    width: 300px;
+    margin: auto;
+    border-radius: 10px;
+    margin: 30px;
+    transition: all;
+    z-index: 1;
+}
+.Work img:hover
+{
+    transform: scale(1.05);
+    
+}
+h2
+{
+    margin: 20px;
+}
+footer
+{
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    margin-top: 20px;
+    text-align: center;
+}
+footer .footer
+{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+}
+
+.footer .column
+{
+    margin: 10px;
+}
+
+.footer .column a
+{
+    display: block;
+    margin: 20px;
+    text-decoration: none;
+    color: #eee;
+    transition: all .5s;
+}
+.footer .column a:hover
+{
+
+    color: orange;
+}
+/* footer p 
+{
+    text-align: center;
+    margin-top: 10px;
+} */
+header
+{
+    position: sticky;
+    top: 0;
+    z-index: 2;
+}
